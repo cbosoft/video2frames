@@ -1,0 +1,13 @@
+[project]
+name = "video2frames"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ffmpeg-python>=0.2.0",
+    "tqdm>=4.69.0",
+]
+
+[project.scripts]
+v2f = "video2frames.main:main"
